@@ -1611,6 +1611,18 @@ LOCATION:〒400-0812 山梨県甲府市和戸町 1303 山梨県立青少
  年センター
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:甲斐国もくもく会 #35 (甲府/オンライン)
+DTSTART:20270131T133000
+DTEND:20270131T170000
+DTSTAMP:20261227T080030Z
+UID:event_411930@connpass.com
+DESCRIPTION:https://kainokuni.connpass.com/event/411930/
+LAST-MODIFIED:20261227T080030Z
+LOCATION:山梨県甲府市丸の内２丁目３５−１ やまなし地
+ 域づくり交流センター やまなし地域づくり交流センタ
+ ー 大会議室
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:子ども向けプログラミングクラブ コーダー道場
  甲府#59
 DTSTART:20270207T093000
